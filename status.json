@@ -1,0 +1,610 @@
+{
+  "schema": 2,
+  "generated_at": "2026-12-05T18:14:53Z",
+  "generated_at_ts": 1796494493,
+  "monitor": {
+    "provider": "GitHub Actions",
+    "cadence_minutes": 5,
+    "retries_per_check": 3,
+    "timeout_seconds": 8,
+    "history_window_hours": 72,
+    "degraded_latency_ms": 1800
+  },
+  "overall": {
+    "state": "partial_outage",
+    "down_services": [
+      "hosting",
+      "mks",
+      "delta"
+    ],
+    "degraded_services": [],
+    "open_incidents": 3
+  },
+  "services": {
+    "store": {
+      "id": "store",
+      "name": "M4I Store",
+      "url": "https://store.m4i.ma/",
+      "kind": "M4I Product",
+      "critical": true,
+      "state": "operational",
+      "latency_ms": 822,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 822,
+          "error": null
+        }
+      ],
+      "availability_72h": 100.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "operational",
+          "latency_ms": 789,
+          "http_status": 200
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "operational",
+          "latency_ms": 505,
+          "http_status": 200
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "operational",
+          "latency_ms": 699,
+          "http_status": 200
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "operational",
+          "latency_ms": 724,
+          "http_status": 200
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "operational",
+          "latency_ms": 747,
+          "http_status": 200
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "operational",
+          "latency_ms": 471,
+          "http_status": 200
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "operational",
+          "latency_ms": 822,
+          "http_status": 200
+        }
+      ]
+    },
+    "hosting": {
+      "id": "hosting",
+      "name": "M4I Hosting",
+      "url": "https://hostingg.m4i.ma/",
+      "kind": "M4I Product",
+      "critical": true,
+      "state": "major_outage",
+      "latency_ms": 702,
+      "http_status": 503,
+      "error": "HTTP 503",
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 503,
+          "latency_ms": 904,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 2,
+          "http_status": 503,
+          "latency_ms": 883,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 3,
+          "http_status": 503,
+          "latency_ms": 702,
+          "error": "HTTP 503"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "major_outage",
+          "latency_ms": 367,
+          "http_status": 503
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "major_outage",
+          "latency_ms": 575,
+          "http_status": 503
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "major_outage",
+          "latency_ms": 743,
+          "http_status": 503
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "major_outage",
+          "latency_ms": 685,
+          "http_status": 503
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "major_outage",
+          "latency_ms": 730,
+          "http_status": 503
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "major_outage",
+          "latency_ms": 557,
+          "http_status": 503
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "major_outage",
+          "latency_ms": 702,
+          "http_status": 503
+        }
+      ]
+    },
+    "app": {
+      "id": "app",
+      "name": "MKS RolePlay",
+      "url": "https://app.m4i.ma/",
+      "kind": "M4I Platform",
+      "critical": true,
+      "state": "operational",
+      "latency_ms": 703,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 703,
+          "error": null
+        }
+      ],
+      "availability_72h": 100.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "operational",
+          "latency_ms": 737,
+          "http_status": 200
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "operational",
+          "latency_ms": 468,
+          "http_status": 200
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "operational",
+          "latency_ms": 701,
+          "http_status": 200
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "operational",
+          "latency_ms": 725,
+          "http_status": 200
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "operational",
+          "latency_ms": 657,
+          "http_status": 200
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "operational",
+          "latency_ms": 453,
+          "http_status": 200
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "operational",
+          "latency_ms": 703,
+          "http_status": 200
+        }
+      ]
+    },
+    "mks": {
+      "id": "mks",
+      "name": "MKS Platform",
+      "url": "https://mks.m4i.ma/",
+      "kind": "M4I Platform",
+      "critical": true,
+      "state": "major_outage",
+      "latency_ms": 370,
+      "http_status": 525,
+      "error": "HTTP 525",
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 525,
+          "latency_ms": 658,
+          "error": "HTTP 525"
+        },
+        {
+          "attempt": 2,
+          "http_status": 525,
+          "latency_ms": 393,
+          "error": "HTTP 525"
+        },
+        {
+          "attempt": 3,
+          "http_status": 525,
+          "latency_ms": 370,
+          "error": "HTTP 525"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "major_outage",
+          "latency_ms": 369,
+          "http_status": 525
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "major_outage",
+          "latency_ms": 291,
+          "http_status": 525
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "major_outage",
+          "latency_ms": 353,
+          "http_status": 525
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "major_outage",
+          "latency_ms": 331,
+          "http_status": 525
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "major_outage",
+          "latency_ms": 337,
+          "http_status": 525
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "major_outage",
+          "latency_ms": 241,
+          "http_status": 525
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "major_outage",
+          "latency_ms": 370,
+          "http_status": 525
+        }
+      ]
+    },
+    "dashboard": {
+      "id": "dashboard",
+      "name": "M4I Dashboard",
+      "url": "https://dashboard.m4i.ma/",
+      "kind": "Operations",
+      "critical": true,
+      "state": "operational",
+      "latency_ms": 1036,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 1036,
+          "error": null
+        }
+      ],
+      "availability_72h": 100.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "operational",
+          "latency_ms": 767,
+          "http_status": 200
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "operational",
+          "latency_ms": 862,
+          "http_status": 200
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "operational",
+          "latency_ms": 638,
+          "http_status": 200
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "operational",
+          "latency_ms": 1581,
+          "http_status": 200
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "operational",
+          "latency_ms": 769,
+          "http_status": 200
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "operational",
+          "latency_ms": 514,
+          "http_status": 200
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "operational",
+          "latency_ms": 1036,
+          "http_status": 200
+        }
+      ]
+    },
+    "delta": {
+      "id": "delta",
+      "name": "Delta Ascenseur",
+      "url": "https://delta-ascenseur.m4i.ma/",
+      "kind": "Client Work",
+      "critical": false,
+      "state": "major_outage",
+      "latency_ms": 221,
+      "http_status": 503,
+      "error": "HTTP 503",
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 503,
+          "latency_ms": 705,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 2,
+          "http_status": 503,
+          "latency_ms": 569,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 3,
+          "http_status": 503,
+          "latency_ms": 221,
+          "error": "HTTP 503"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "major_outage",
+          "latency_ms": 538,
+          "http_status": 503
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "major_outage",
+          "latency_ms": 371,
+          "http_status": 503
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "major_outage",
+          "latency_ms": 211,
+          "http_status": 503
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "major_outage",
+          "latency_ms": 186,
+          "http_status": 503
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "major_outage",
+          "latency_ms": 551,
+          "http_status": 503
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "major_outage",
+          "latency_ms": 358,
+          "http_status": 503
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "major_outage",
+          "latency_ms": 221,
+          "http_status": 503
+        }
+      ]
+    },
+    "nightmare": {
+      "id": "nightmare",
+      "name": "NIGHTMARE",
+      "url": "https://nightmare.m4i.ma/",
+      "kind": "Client Work",
+      "critical": false,
+      "state": "operational",
+      "latency_ms": 508,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-05T18:14:53Z",
+      "checked_at_ts": 1796494493,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 508,
+          "error": null
+        }
+      ],
+      "availability_72h": 100.0,
+      "history": [
+        {
+          "ts": 1796235600,
+          "at": "2026-12-02T18:20:00Z",
+          "state": "operational",
+          "latency_ms": 719,
+          "http_status": 200
+        },
+        {
+          "ts": 1796326821,
+          "at": "2026-12-03T19:40:21Z",
+          "state": "operational",
+          "latency_ms": 493,
+          "http_status": 200
+        },
+        {
+          "ts": 1796378361,
+          "at": "2026-12-04T09:59:21Z",
+          "state": "operational",
+          "latency_ms": 689,
+          "http_status": 200
+        },
+        {
+          "ts": 1796410147,
+          "at": "2026-12-04T18:49:07Z",
+          "state": "operational",
+          "latency_ms": 453,
+          "http_status": 200
+        },
+        {
+          "ts": 1796433905,
+          "at": "2026-12-05T01:25:05Z",
+          "state": "operational",
+          "latency_ms": 699,
+          "http_status": 200
+        },
+        {
+          "ts": 1796462633,
+          "at": "2026-12-05T09:23:53Z",
+          "state": "operational",
+          "latency_ms": 449,
+          "http_status": 200
+        },
+        {
+          "ts": 1796494493,
+          "at": "2026-12-05T18:14:53Z",
+          "state": "operational",
+          "latency_ms": 508,
+          "http_status": 200
+        }
+      ]
+    }
+  },
+  "incidents": [
+    {
+      "id": "mks-1794884377",
+      "service_id": "mks",
+      "service_name": "MKS Platform",
+      "title": "MKS Platform is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-11-17T02:59:37Z",
+      "started_at_ts": 1794884377,
+      "last_update_at": "2026-12-05T18:14:53Z",
+      "message": "HTTP 525"
+    },
+    {
+      "id": "hosting-1789577108",
+      "service_id": "hosting",
+      "service_name": "M4I Hosting",
+      "title": "M4I Hosting is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-09-16T16:45:08Z",
+      "started_at_ts": 1789577108,
+      "last_update_at": "2026-12-05T18:14:53Z",
+      "message": "HTTP 503"
+    },
+    {
+      "id": "delta-1789577108",
+      "service_id": "delta",
+      "service_name": "Delta Ascenseur",
+      "title": "Delta Ascenseur is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-09-16T16:45:08Z",
+      "started_at_ts": 1789577108,
+      "last_update_at": "2026-12-05T18:14:53Z",
+      "message": "HTTP 503"
+    }
+  ]
+}
