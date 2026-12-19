@@ -1,0 +1,1064 @@
+{
+  "schema": 2,
+  "generated_at": "2026-12-19T17:47:18Z",
+  "generated_at_ts": 1797702438,
+  "monitor": {
+    "provider": "GitHub Actions",
+    "cadence_minutes": 5,
+    "retries_per_check": 3,
+    "timeout_seconds": 8,
+    "history_window_hours": 72,
+    "degraded_latency_ms": 1800
+  },
+  "overall": {
+    "state": "partial_outage",
+    "down_services": [
+      "hosting",
+      "mks",
+      "delta"
+    ],
+    "degraded_services": [
+      "dashboard"
+    ],
+    "open_incidents": 3
+  },
+  "services": {
+    "store": {
+      "id": "store",
+      "name": "M4I Store",
+      "url": "https://store.m4i.ma/",
+      "kind": "M4I Product",
+      "critical": true,
+      "state": "operational",
+      "latency_ms": 589,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 589,
+          "error": null
+        }
+      ],
+      "availability_72h": 93.333,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "operational",
+          "latency_ms": 642,
+          "http_status": 200
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "operational",
+          "latency_ms": 580,
+          "http_status": 200
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8039,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "operational",
+          "latency_ms": 739,
+          "http_status": 200
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "operational",
+          "latency_ms": 535,
+          "http_status": 200
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "operational",
+          "latency_ms": 668,
+          "http_status": 200
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "operational",
+          "latency_ms": 742,
+          "http_status": 200
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "operational",
+          "latency_ms": 1353,
+          "http_status": 200
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "operational",
+          "latency_ms": 590,
+          "http_status": 200
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "operational",
+          "latency_ms": 894,
+          "http_status": 200
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "operational",
+          "latency_ms": 729,
+          "http_status": 200
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "operational",
+          "latency_ms": 793,
+          "http_status": 200
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "operational",
+          "latency_ms": 463,
+          "http_status": 200
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "operational",
+          "latency_ms": 764,
+          "http_status": 200
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "operational",
+          "latency_ms": 589,
+          "http_status": 200
+        }
+      ]
+    },
+    "hosting": {
+      "id": "hosting",
+      "name": "M4I Hosting",
+      "url": "https://hostingg.m4i.ma/",
+      "kind": "M4I Product",
+      "critical": true,
+      "state": "major_outage",
+      "latency_ms": 546,
+      "http_status": 503,
+      "error": "HTTP 503",
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 503,
+          "latency_ms": 1347,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 2,
+          "http_status": 503,
+          "latency_ms": 536,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 3,
+          "http_status": 503,
+          "latency_ms": 546,
+          "error": "HTTP 503"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "major_outage",
+          "latency_ms": 611,
+          "http_status": 503
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "major_outage",
+          "latency_ms": 531,
+          "http_status": 503
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8031,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "major_outage",
+          "latency_ms": 676,
+          "http_status": 503
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "major_outage",
+          "latency_ms": 541,
+          "http_status": 503
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "major_outage",
+          "latency_ms": 557,
+          "http_status": 503
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "major_outage",
+          "latency_ms": 375,
+          "http_status": 503
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "major_outage",
+          "latency_ms": 356,
+          "http_status": 503
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "major_outage",
+          "latency_ms": 647,
+          "http_status": 503
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "major_outage",
+          "latency_ms": 698,
+          "http_status": 503
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "major_outage",
+          "latency_ms": 725,
+          "http_status": 503
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "major_outage",
+          "latency_ms": 719,
+          "http_status": 503
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "major_outage",
+          "latency_ms": 477,
+          "http_status": 503
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "major_outage",
+          "latency_ms": 400,
+          "http_status": 503
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "major_outage",
+          "latency_ms": 546,
+          "http_status": 503
+        }
+      ]
+    },
+    "app": {
+      "id": "app",
+      "name": "MKS RolePlay",
+      "url": "https://app.m4i.ma/",
+      "kind": "M4I Platform",
+      "critical": true,
+      "state": "operational",
+      "latency_ms": 494,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 494,
+          "error": null
+        }
+      ],
+      "availability_72h": 93.333,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "operational",
+          "latency_ms": 670,
+          "http_status": 200
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "operational",
+          "latency_ms": 950,
+          "http_status": 200
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8033,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "operational",
+          "latency_ms": 678,
+          "http_status": 200
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "operational",
+          "latency_ms": 536,
+          "http_status": 200
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "operational",
+          "latency_ms": 579,
+          "http_status": 200
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "operational",
+          "latency_ms": 529,
+          "http_status": 200
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "operational",
+          "latency_ms": 553,
+          "http_status": 200
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "operational",
+          "latency_ms": 586,
+          "http_status": 200
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "operational",
+          "latency_ms": 782,
+          "http_status": 200
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "operational",
+          "latency_ms": 666,
+          "http_status": 200
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "operational",
+          "latency_ms": 566,
+          "http_status": 200
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "operational",
+          "latency_ms": 478,
+          "http_status": 200
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "operational",
+          "latency_ms": 862,
+          "http_status": 200
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "operational",
+          "latency_ms": 494,
+          "http_status": 200
+        }
+      ]
+    },
+    "mks": {
+      "id": "mks",
+      "name": "MKS Platform",
+      "url": "https://mks.m4i.ma/",
+      "kind": "M4I Platform",
+      "critical": true,
+      "state": "major_outage",
+      "latency_ms": 234,
+      "http_status": 525,
+      "error": "HTTP 525",
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 525,
+          "latency_ms": 356,
+          "error": "HTTP 525"
+        },
+        {
+          "attempt": 2,
+          "http_status": 525,
+          "latency_ms": 322,
+          "error": "HTTP 525"
+        },
+        {
+          "attempt": 3,
+          "http_status": 525,
+          "latency_ms": 234,
+          "error": "HTTP 525"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "major_outage",
+          "latency_ms": 330,
+          "http_status": 525
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "major_outage",
+          "latency_ms": 309,
+          "http_status": 525
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8029,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "major_outage",
+          "latency_ms": 356,
+          "http_status": 525
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "major_outage",
+          "latency_ms": 250,
+          "http_status": 525
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "major_outage",
+          "latency_ms": 1454,
+          "http_status": 525
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "major_outage",
+          "latency_ms": 362,
+          "http_status": 525
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "major_outage",
+          "latency_ms": 282,
+          "http_status": 525
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "major_outage",
+          "latency_ms": 363,
+          "http_status": 525
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "major_outage",
+          "latency_ms": 379,
+          "http_status": 525
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "major_outage",
+          "latency_ms": 342,
+          "http_status": 525
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "major_outage",
+          "latency_ms": 374,
+          "http_status": 525
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "major_outage",
+          "latency_ms": 227,
+          "http_status": 525
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "major_outage",
+          "latency_ms": 392,
+          "http_status": 525
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "major_outage",
+          "latency_ms": 234,
+          "http_status": 525
+        }
+      ]
+    },
+    "dashboard": {
+      "id": "dashboard",
+      "name": "M4I Dashboard",
+      "url": "https://dashboard.m4i.ma/",
+      "kind": "Operations",
+      "critical": true,
+      "state": "degraded",
+      "latency_ms": 2416,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2416,
+          "error": null
+        }
+      ],
+      "availability_72h": 93.333,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "operational",
+          "latency_ms": 725,
+          "http_status": 200
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "operational",
+          "latency_ms": 750,
+          "http_status": 200
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8031,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "operational",
+          "latency_ms": 982,
+          "http_status": 200
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "operational",
+          "latency_ms": 714,
+          "http_status": 200
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "operational",
+          "latency_ms": 737,
+          "http_status": 200
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "operational",
+          "latency_ms": 792,
+          "http_status": 200
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "operational",
+          "latency_ms": 616,
+          "http_status": 200
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "operational",
+          "latency_ms": 1321,
+          "http_status": 200
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "operational",
+          "latency_ms": 835,
+          "http_status": 200
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "operational",
+          "latency_ms": 746,
+          "http_status": 200
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "operational",
+          "latency_ms": 779,
+          "http_status": 200
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "operational",
+          "latency_ms": 405,
+          "http_status": 200
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "operational",
+          "latency_ms": 659,
+          "http_status": 200
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "degraded",
+          "latency_ms": 2416,
+          "http_status": 200
+        }
+      ]
+    },
+    "delta": {
+      "id": "delta",
+      "name": "Delta Ascenseur",
+      "url": "https://delta-ascenseur.m4i.ma/",
+      "kind": "Client Work",
+      "critical": false,
+      "state": "major_outage",
+      "latency_ms": 359,
+      "http_status": 503,
+      "error": "HTTP 503",
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 503,
+          "latency_ms": 644,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 2,
+          "http_status": 503,
+          "latency_ms": 343,
+          "error": "HTTP 503"
+        },
+        {
+          "attempt": 3,
+          "http_status": 503,
+          "latency_ms": 359,
+          "error": "HTTP 503"
+        }
+      ],
+      "availability_72h": 0.0,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "major_outage",
+          "latency_ms": 211,
+          "http_status": 503
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "major_outage",
+          "latency_ms": 359,
+          "http_status": 503
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8031,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "major_outage",
+          "latency_ms": 535,
+          "http_status": 503
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "major_outage",
+          "latency_ms": 475,
+          "http_status": 503
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "major_outage",
+          "latency_ms": 349,
+          "http_status": 503
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "major_outage",
+          "latency_ms": 219,
+          "http_status": 503
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "major_outage",
+          "latency_ms": 177,
+          "http_status": 503
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "major_outage",
+          "latency_ms": 265,
+          "http_status": 503
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "major_outage",
+          "latency_ms": 562,
+          "http_status": 503
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "major_outage",
+          "latency_ms": 522,
+          "http_status": 503
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "major_outage",
+          "latency_ms": 547,
+          "http_status": 503
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "major_outage",
+          "latency_ms": 329,
+          "http_status": 503
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "major_outage",
+          "latency_ms": 220,
+          "http_status": 503
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "major_outage",
+          "latency_ms": 359,
+          "http_status": 503
+        }
+      ]
+    },
+    "nightmare": {
+      "id": "nightmare",
+      "name": "NIGHTMARE",
+      "url": "https://nightmare.m4i.ma/",
+      "kind": "Client Work",
+      "critical": false,
+      "state": "operational",
+      "latency_ms": 575,
+      "http_status": 200,
+      "error": null,
+      "checked_at": "2026-12-19T17:47:18Z",
+      "checked_at_ts": 1797702438,
+      "attempts": [
+        {
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 575,
+          "error": null
+        }
+      ],
+      "availability_72h": 93.333,
+      "history": [
+        {
+          "ts": 1797459099,
+          "at": "2026-12-16T22:11:39Z",
+          "state": "operational",
+          "latency_ms": 601,
+          "http_status": 200
+        },
+        {
+          "ts": 1797474115,
+          "at": "2026-12-17T02:21:55Z",
+          "state": "operational",
+          "latency_ms": 456,
+          "http_status": 200
+        },
+        {
+          "ts": 1797496639,
+          "at": "2026-12-17T08:37:19Z",
+          "state": "major_outage",
+          "latency_ms": 8030,
+          "http_status": null
+        },
+        {
+          "ts": 1797520859,
+          "at": "2026-12-17T15:20:59Z",
+          "state": "operational",
+          "latency_ms": 694,
+          "http_status": 200
+        },
+        {
+          "ts": 1797536897,
+          "at": "2026-12-17T19:48:17Z",
+          "state": "operational",
+          "latency_ms": 619,
+          "http_status": 200
+        },
+        {
+          "ts": 1797548891,
+          "at": "2026-12-17T23:08:11Z",
+          "state": "operational",
+          "latency_ms": 679,
+          "http_status": 200
+        },
+        {
+          "ts": 1797559925,
+          "at": "2026-12-18T02:12:05Z",
+          "state": "operational",
+          "latency_ms": 832,
+          "http_status": 200
+        },
+        {
+          "ts": 1797581496,
+          "at": "2026-12-18T08:11:36Z",
+          "state": "operational",
+          "latency_ms": 555,
+          "http_status": 200
+        },
+        {
+          "ts": 1797605955,
+          "at": "2026-12-18T14:59:15Z",
+          "state": "operational",
+          "latency_ms": 676,
+          "http_status": 200
+        },
+        {
+          "ts": 1797622407,
+          "at": "2026-12-18T19:33:27Z",
+          "state": "operational",
+          "latency_ms": 688,
+          "http_status": 200
+        },
+        {
+          "ts": 1797634868,
+          "at": "2026-12-18T23:01:08Z",
+          "state": "operational",
+          "latency_ms": 559,
+          "http_status": 200
+        },
+        {
+          "ts": 1797645484,
+          "at": "2026-12-19T01:58:04Z",
+          "state": "operational",
+          "latency_ms": 576,
+          "http_status": 200
+        },
+        {
+          "ts": 1797665327,
+          "at": "2026-12-19T07:28:47Z",
+          "state": "operational",
+          "latency_ms": 314,
+          "http_status": 200
+        },
+        {
+          "ts": 1797686954,
+          "at": "2026-12-19T13:29:14Z",
+          "state": "operational",
+          "latency_ms": 534,
+          "http_status": 200
+        },
+        {
+          "ts": 1797702438,
+          "at": "2026-12-19T17:47:18Z",
+          "state": "operational",
+          "latency_ms": 575,
+          "http_status": 200
+        }
+      ]
+    }
+  },
+  "incidents": [
+    {
+      "id": "nightmare-1797496639",
+      "service_id": "nightmare",
+      "service_name": "NIGHTMARE",
+      "title": "NIGHTMARE is not responding",
+      "status": "resolved",
+      "severity": "major_outage",
+      "started_at": "2026-12-17T08:37:19Z",
+      "started_at_ts": 1797496639,
+      "last_update_at": "2026-12-17T15:20:59Z",
+      "message": "Service recovered and passed the monitor check.",
+      "resolved_at": "2026-12-17T15:20:59Z",
+      "resolved_at_ts": 1797520859,
+      "duration_seconds": 24220
+    },
+    {
+      "id": "dashboard-1797496639",
+      "service_id": "dashboard",
+      "service_name": "M4I Dashboard",
+      "title": "M4I Dashboard is not responding",
+      "status": "resolved",
+      "severity": "major_outage",
+      "started_at": "2026-12-17T08:37:19Z",
+      "started_at_ts": 1797496639,
+      "last_update_at": "2026-12-17T15:20:59Z",
+      "message": "Service recovered and passed the monitor check.",
+      "resolved_at": "2026-12-17T15:20:59Z",
+      "resolved_at_ts": 1797520859,
+      "duration_seconds": 24220
+    },
+    {
+      "id": "app-1797496639",
+      "service_id": "app",
+      "service_name": "MKS RolePlay",
+      "title": "MKS RolePlay is not responding",
+      "status": "resolved",
+      "severity": "major_outage",
+      "started_at": "2026-12-17T08:37:19Z",
+      "started_at_ts": 1797496639,
+      "last_update_at": "2026-12-17T15:20:59Z",
+      "message": "Service recovered and passed the monitor check.",
+      "resolved_at": "2026-12-17T15:20:59Z",
+      "resolved_at_ts": 1797520859,
+      "duration_seconds": 24220
+    },
+    {
+      "id": "store-1797496639",
+      "service_id": "store",
+      "service_name": "M4I Store",
+      "title": "M4I Store is not responding",
+      "status": "resolved",
+      "severity": "major_outage",
+      "started_at": "2026-12-17T08:37:19Z",
+      "started_at_ts": 1797496639,
+      "last_update_at": "2026-12-17T15:20:59Z",
+      "message": "Service recovered and passed the monitor check.",
+      "resolved_at": "2026-12-17T15:20:59Z",
+      "resolved_at_ts": 1797520859,
+      "duration_seconds": 24220
+    },
+    {
+      "id": "mks-1794884377",
+      "service_id": "mks",
+      "service_name": "MKS Platform",
+      "title": "MKS Platform is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-11-17T02:59:37Z",
+      "started_at_ts": 1794884377,
+      "last_update_at": "2026-12-19T17:47:18Z",
+      "message": "HTTP 525"
+    },
+    {
+      "id": "hosting-1789577108",
+      "service_id": "hosting",
+      "service_name": "M4I Hosting",
+      "title": "M4I Hosting is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-09-16T16:45:08Z",
+      "started_at_ts": 1789577108,
+      "last_update_at": "2026-12-19T17:47:18Z",
+      "message": "HTTP 503"
+    },
+    {
+      "id": "delta-1789577108",
+      "service_id": "delta",
+      "service_name": "Delta Ascenseur",
+      "title": "Delta Ascenseur is not responding",
+      "status": "open",
+      "severity": "major_outage",
+      "started_at": "2026-09-16T16:45:08Z",
+      "started_at_ts": 1789577108,
+      "last_update_at": "2026-12-19T17:47:18Z",
+      "message": "HTTP 503"
+    }
+  ]
+}
